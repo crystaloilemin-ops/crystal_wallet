@@ -18,9 +18,9 @@
           <path d="M6 15h4"/><circle cx="17" cy="14.5" r="1.2" fill="#3ddc84" stroke="none"/>
         </svg>
       </div>
-      <h1>Мой кошелёк</h1>
-      <p class="hello" id="helloText">Ассаляму алейкум, Эмин</p>
-      <p class="hint">Введите PIN-код для входа</p>
+      <h1>Crystal Wallet</h1>
+      <p class="hello" id="helloText">Ассаляму Алейкум, Эмин</p>
+      
       <div class="dots" id="pinDots"><span></span><span></span><span></span><span></span></div>
       <p class="pin-error" id="pinError"></p>
       <div class="keypad" id="keypad">
@@ -39,8 +39,7 @@
   <section id="scr-main" class="screen">
     <header class="top">
       <div>
-        <p class="greet">Ассаляму алейкум, Эмин</p>
-        <h2 id="pageTitle">Общий баланс</h2>
+       
       </div>
       <button class="icon-btn" id="lockBtn" aria-label="Заблокировать">
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4.5" y="10.5" width="15" height="10" rx="2.5"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5"/></svg>
@@ -51,7 +50,7 @@
       <!-- вкладка Баланс -->
       <div id="tab-balance" class="tab active">
         <div class="card">
-          <p class="label">Общий баланс</p>
+          <p class="label">Баланс</p>
           <div class="amount-row">
             <span class="amount" id="balanceMain">—</span>
             <button class="icon-btn" id="editMain" aria-label="Изменить баланс">
@@ -78,14 +77,14 @@
           <h3>Актуальные курсы</h3>
           <div class="rate-row"><span>За 1 $</span><input id="rateUsd" inputmode="decimal"></div>
           <div class="rate-row"><span>За 1 €</span><input id="rateEur" inputmode="decimal"></div>
-          <p class="rate-note">Курсы можно менять вручную — балансы в $ и € пересчитаются сразу.</p>
+          
         </div>
       </div>
 
       <!-- вкладка Проект -->
       <div id="tab-project" class="tab">
         <div class="card">
-          <p class="label">Баланс проекта</p>
+          <p class="label">Баланс</p>
           <div class="amount-row">
             <span class="amount" id="balanceProject">—</span>
             <button class="icon-btn" id="editProject" aria-label="Изменить баланс">
