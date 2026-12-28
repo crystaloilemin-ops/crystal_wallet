@@ -5,6 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Мой кошелёк</title>
   <link rel="icon" type="image/png" href="icon.png">
+  <link rel="manifest" href="manifest.json">
+
 <link rel="apple-touch-icon" href="icon.png">
 <meta name="theme-color" content="#EEF1F7">
 
@@ -179,5 +181,12 @@
 </div>
 
 <script src="script.js"></script>
+  
+  <script>
+if ('serviceWorker' in navigator) {
+  navigator.serviceWorker.register('sw.js');
+}
+</script>
+
 </body>
 </html>
